@@ -11,7 +11,7 @@ Built for the MSc Artificial Intelligence module CS5803 at Brunel University Lon
 
 | Power BI | Tableau |
 |---|---|
-| ![Power BI dashboard](screenshots/powerbi_dashboard.png) | ![Tableau dashboard](tableau_dashboard.png) |
+| ![Power BI dashboard](screenshots/powerbi_dashboard.png) | ![Tableau dashboard](screenshots/tableau_dashboard.png) |
 
 > **Tableau Public (live):** *add your Tableau Public link here*
 
