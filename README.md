@@ -11,16 +11,17 @@ Built for the MSc Artificial Intelligence module CS5803 at Brunel University Lon
 
 | Power BI | Tableau |
 |---|---|
-| ![Power BI dashboard](screenshots/powerbi_dashboard.png) | ![Tableau dashboard](screenshots/tableau_dashboard.png) |
+| ![Power BI dashboard](powerbi_dashboard.png) | ![Tableau dashboard](tableau_dashboard.png) |
 
 > **Tableau Public (live):** *add your Tableau Public link here*
 
-## Repository structure
+## Files
 
 ```
-powerbi/data_science_salary_dashboard.pbix    Power BI report (5 pages)
-tableau/data_science_salary_dashboard.twbx    Tableau workbook (sheets, dashboard, story; data included)
-screenshots/                                  Dashboard images used in this README
+data_science_salary_dashboard.pbix    Power BI report (5 pages)
+data_science_salary_dashboard.twbx    Tableau workbook (sheets, dashboard, story; data included)
+powerbi_dashboard.png                 Power BI dashboard screenshot
+tableau_dashboard.png                 Tableau dashboard screenshot
 ```
 
 ## Dataset
@@ -68,7 +69,7 @@ The sheets come together in an interactive **Dashboard** and a **Story** that wa
 - **Median salary by level:** **Entry $87.6k → Mid $130k → Senior $160.7k → Executive $190k**
 - **Growth:** average salary rose by about **$53k (+52%)** from 2020 to 2025. The 2020 sample is small.
 - **Recent change:** Entry and Senior averages dipped slightly in 2025, while Executive pay kept rising.
-- **Highest-paying roles** (at least 10 records) are leadership roles: Head of Machine Learning, Engineering Manager, Director of Machine Learning and Head of AI.
+- **Highest-paying roles:** the top-15 chart is led by Analytics Engineering Manager (~$400k) and Data Science Tech Lead ($375k), but these have few records. Among roles with at least 10 records, leadership roles lead: Head of Machine Learning, Engineering Manager, Director of Machine Learning and Head of AI.
 
 ## Power BI vs Tableau: what I noticed
 
@@ -77,8 +78,8 @@ The sheets come together in an interactive **Dashboard** and a **Story** that wa
 
 ## How to open
 
-- **Power BI:** open `powerbi/data_science_salary_dashboard.pbix` in [Power BI Desktop](https://www.microsoft.com/power-bi/desktop) (free, Windows).
-- **Tableau:** open `tableau/data_science_salary_dashboard.twbx` in Tableau Desktop or the free [Tableau Public](https://public.tableau.com/app/discover) app.
+- **Power BI:** open `data_science_salary_dashboard.pbix` in [Power BI Desktop](https://www.microsoft.com/power-bi/desktop) (free, Windows).
+- **Tableau:** open `data_science_salary_dashboard.twbx` in Tableau Desktop or the free [Tableau Public](https://public.tableau.com/app/discover) app.
 
 ## Skills shown
 
